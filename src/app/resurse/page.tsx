@@ -12,7 +12,7 @@ export default function Resources() {
   return <main><article className="text-page">
     <Link href="/" className="brand"><span>top</span>edu</Link>
     <p className="kicker">Ghid practic · Pregătirea pentru școală</p>
-    <h1>{title}</h1>
+    <p><Link className="primary-button" href="/magazin">Intră în magazin →</Link></p><h1>{title}</h1>
     <p className="lead">Începeți cu lista primită de la școală. Puneți pe masă lucrurile rămase de anul trecut și alegeți împreună ce mai poate fi folosit.</p>
     <section>
       <h2>Ghiozdanul potrivit pentru o zi obișnuită</h2>

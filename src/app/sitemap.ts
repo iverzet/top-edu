@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Keep lastmod stable between requests; update this when the official import changes.
   const updated = new Date("2026-10-26T00:00:00.000Z");
   return [
+    { url: SITE_URL + "/magazin", changeFrequency: "daily", priority: 0.8 },
     { url: SITE_URL + "/resurse", changeFrequency: "monthly", priority: 0.7 },
     { url: SITE_URL, lastModified: updated, changeFrequency: "weekly", priority: 1 },
     { url: `${SITE_URL}/metodologie`, lastModified: updated, changeFrequency: "monthly", priority: 0.8 },
