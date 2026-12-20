@@ -11,7 +11,9 @@ concurrency:
 jobs:
   audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 105
+    environment: profitshare
+    if: github.ref == 'refs/heads/main' && github.repository == 'iverzet/top-edu'
     permissions:
       contents: write
     steps:
@@ -21,9 +23,18 @@ jobs:
       - run: node ops/health.mjs
         id: health
         continue-on-error: true
-      - run: node ops/prices.mjs
+      - name: Read current prices only when configured
         id: prices
+        if: steps.health.outcome == 'success'
         continue-on-error: true
+        env:
+          PS_AUTH: ${{ secrets.PS_AUTH }}
+        run: |
+          if [[ -z "$PS_AUTH" ]]; then
+            echo "Price feed not configured" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          python3 ops/merchant.py
       - name: Save validated public snapshots on the data branch
         env:
           GH_TOKEN: ${{ github.token }}
@@ -45,7 +56,7 @@ jobs:
           fi
           printf '%s\n' '{"git":{"deploymentEnabled":false}}' >vercel.json
           if [[ "$HEALTH" == success ]]; then cp ../out/{vitrina,products,offers}.json .; fi
-          if [[ "$PRICES" == success ]]; then cp ../out/checks.json .; fi
+          if [[ "$PRICES" == success && -f ../out/checks.json ]]; then cp ../out/checks.json .; fi
           if [[ "$HEALTH" != success && "$PRICES" != success ]]; then exit 1; fi
           git add -- *.json
           if ! git diff --cached --quiet; then
