@@ -13,6 +13,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: SITE_URL + "/resurse", changeFrequency: "monthly", priority: 0.7 },
     { url: SITE_URL, lastModified: updated, changeFrequency: "weekly", priority: 1 },
     { url: `${SITE_URL}/metodologie`, lastModified: updated, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE_URL}/despre`, lastModified: updated, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${SITE_URL}/termeni`, lastModified: updated, changeFrequency: "monthly", priority: 0.4 },
+    { url: `${SITE_URL}/contact`, lastModified: updated, changeFrequency: "monthly", priority: 0.5 },
+    { url: `${SITE_URL}/confidentialitate`, lastModified: updated, changeFrequency: "monthly", priority: 0.4 },
     { url: `${SITE_URL}/recenzii`, lastModified: updated, changeFrequency: "monthly", priority: 0.7 },
     ...profileVariantKinds.map((kind) => ({ url: `${SITE_URL}/profiluri/${kind}`, lastModified: updated, changeFrequency: "monthly" as const, priority: 0.6 })),
     ...schools.map((school) => {
