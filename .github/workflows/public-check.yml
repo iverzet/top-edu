@@ -1,0 +1,55 @@
+name: Daily public site checks
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: daily-public-check
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: node ops/health.mjs
+        id: health
+        continue-on-error: true
+      - run: node ops/prices.mjs
+        id: prices
+        continue-on-error: true
+      - name: Save validated public snapshots on the data branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEALTH: ${{ steps.health.outcome }}
+          PRICES: ${{ steps.prices.outcome }}
+        run: |
+          set -euo pipefail
+          if [[ "$GITHUB_REF" != refs/heads/main ]]; then exit 1; fi
+          mkdir snapshots
+          cd snapshots
+          git init -q -b public-data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          gh auth setup-git
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          if git ls-remote --exit-code origin refs/heads/public-data >/dev/null; then
+            git fetch --depth=1 origin public-data
+            git reset --hard FETCH_HEAD
+          fi
+          printf '%s\n' '{"git":{"deploymentEnabled":false}}' >vercel.json
+          if [[ "$HEALTH" == success ]]; then cp ../out/{vitrina,products,offers}.json .; fi
+          if [[ "$PRICES" == success ]]; then cp ../out/checks.json .; fi
+          if [[ "$HEALTH" != success && "$PRICES" != success ]]; then exit 1; fi
+          git add -- *.json
+          if ! git diff --cached --quiet; then
+            git commit -qm "Refresh public snapshots [skip ci]"
+            git push origin HEAD:public-data
+          fi
+          [[ "$HEALTH" == success && "$PRICES" == success ]]
