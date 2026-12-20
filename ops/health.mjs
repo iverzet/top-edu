@@ -1,6 +1,7 @@
 import {mkdirSync,writeFileSync} from "node:fs"
 const sites=["https://www.lacepret.ro","https://ong-uri.ro","https://www.top-edu.ro"]
 const failures=[]
+const report={checkedAt:new Date().toISOString(),sitemaps:{},catalog:{}}
 async function read(url){
  const r=await fetch(url,{signal:AbortSignal.timeout(30000)})
  if(!r.ok||new URL(r.url).origin!==new URL(url).origin)throw Error("HTTP "+r.status+" or unexpected redirect")
@@ -15,6 +16,7 @@ for(const site of sites){
    if(path==="/sitemap.xml"){
     const urls=[...text.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1])
     if(!urls.length||urls.some(s=>s!==site&&!s.startsWith(site+"/"))||new Set(urls).size!==urls.length)throw Error("Check sitemap URLs")
+    report.sitemaps[site]=urls.length
     console.log(site,urls.length,"URLs")
    }
    if(!path.includes(".")&&!/<title[^>]*>[^<]+/i.test(text))throw Error("Missing title")
@@ -27,6 +29,7 @@ for(const name of ["products","vitrina","offers"]){
   const text=await read(sites[0]+path)
   const rows=JSON.parse(text)
   if(!Array.isArray(rows)||(!rows.length&&name!=="offers")||new Set(rows.map(p=>p.id)).size!==rows.length)throw Error("Invalid rows")
+  report.catalog[name]=rows.length
   console.log(name,rows.length)
   if(name==="products"){
    const api=JSON.parse(await read(sites[0]+"/api/catalog"))
@@ -39,3 +42,5 @@ for(const name of ["products","vitrina","offers"]){
 }
 if(failures.length){console.error(failures);process.exitCode=1}
 
+
+if(!failures.length)writeFileSync("out/health.json",JSON.stringify(report,null,2))

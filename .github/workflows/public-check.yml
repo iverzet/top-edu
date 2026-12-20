@@ -55,7 +55,7 @@ jobs:
             git reset --hard FETCH_HEAD
           fi
           printf '%s\n' '{"git":{"deploymentEnabled":false}}' >vercel.json
-          if [[ "$HEALTH" == success ]]; then cp ../out/{vitrina,products,offers}.json .; fi
+          if [[ "$HEALTH" == success ]]; then cp ../out/{vitrina,products,offers,health}.json .; fi
           if [[ "$PRICES" == success && -f ../out/checks.json ]]; then cp ../out/checks.json .; fi
           if [[ "$HEALTH" != success && "$PRICES" != success ]]; then exit 1; fi
           git add -- *.json
