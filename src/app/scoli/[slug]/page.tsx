@@ -20,6 +20,7 @@ const SCHOOL_NETWORK_SOURCE = "https://data.gov.ro/dataset/retea-scolara-2025-20
 const AFIR_BENEFICIARIES_SOURCE = "https://www.afir.ro/rapoarte/beneficiari-de-fonduri-europene/date-deschise/";
 const formatNumber = (value?: number) => value === undefined ? "—" : numberFormatter.format(value);
 const formatClasses = (value?: number) => value === undefined ? "—" : value.toLocaleString("ro-RO");
+const formatCandidateDate = (value: string) => new Intl.DateTimeFormat("ro-RO", { timeZone: "UTC" }).format(new Date(`${value}T00:00:00Z`));
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const school = getSchool((await params).slug);
@@ -59,7 +60,11 @@ export default async function SchoolPage({ params }: { params: Promise<{ slug: s
   const quality = aracipStatus ?? enrichment?.quality;
   const schoolInvestments = getSchoolInvestments(school.siiirCode);
   const secondaryContact = school.secondaryContact;
-  const hasSecondaryContact = Boolean(secondaryContact?.address || secondaryContact?.phone || secondaryContact?.email);
+  const secondaryAddressUsed = Boolean(secondaryContact?.address && school.address === secondaryContact.address);
+  const secondaryPhoneUsed = Boolean(secondaryContact?.phone && school.phone === secondaryContact.phone);
+  const secondaryEmailUsed = Boolean(secondaryContact?.email && school.email === secondaryContact.email);
+  const hasSecondaryContact = secondaryAddressUsed || secondaryPhoneUsed || secondaryEmailUsed;
+  const candidateAuditReady = Boolean(secondaryContact?.identityVerified && secondaryContact.checkedAt);
   const mapUrl = coordinates
     ? `https://www.openstreetmap.org/?mlat=${coordinates.latitude}&mlon=${coordinates.longitude}#map=17/${coordinates.latitude}/${coordinates.longitude}`
     : undefined;
@@ -140,8 +145,8 @@ export default async function SchoolPage({ params }: { params: Promise<{ slug: s
 
             {(secondaryContact?.levelsAndSpecializations || secondaryContact?.facilities) && <section className="content-card" id="informatii-suplimentare">
               <p className="kicker">Sursă publică secundară</p><h2>Informații suplimentare despre unitate</h2><p className="card-intro">Aceste detalii completează profilul și sunt afișate separat de datele oficiale.</p>
-              {secondaryContact.levelsAndSpecializations && <div className="tag-group"><h3>Niveluri și specializări raportate</h3><p>{secondaryContact.levelsAndSpecializations}</p></div>}
-              {secondaryContact.facilities && <div className="tag-group"><h3>Facilități raportate</h3><p>{secondaryContact.facilities}</p></div>}
+              {secondaryContact.levelsAndSpecializations && <div className="tag-group"><h3>Niveluri și specializări raportate</h3><p>{secondaryContact.levelsAndSpecializations}</p>{candidateAuditReady && <small>Neverificat — nu s-a putut confirma din surse oficiale. <a href={secondaryContact.sourceUrl} target="_blank" rel="noreferrer">Sursa</a> · Data consultării: {formatCandidateDate(secondaryContact.checkedAt!)}</small>}</div>}
+              {secondaryContact.facilities && <div className="tag-group"><h3>Facilități raportate</h3><p>{secondaryContact.facilities}</p>{candidateAuditReady && <small>Neverificat — nu s-a putut confirma din surse oficiale. <a href={secondaryContact.sourceUrl} target="_blank" rel="noreferrer">Sursa</a> · Data consultării: {formatCandidateDate(secondaryContact.checkedAt!)}</small>}</div>}
               <a className="source-link" href={secondaryContact.sourceUrl} target="_blank" rel="noreferrer">Vezi sursa publică <ArrowUpRight /></a>
             </section>}
 
@@ -177,8 +182,8 @@ export default async function SchoolPage({ params }: { params: Promise<{ slug: s
           </article>
 
           <aside>
-            <section className="facts-card"><h2>{hasSecondaryContact ? "Date publice de contact" : "Date oficiale"}</h2>{hasSecondaryContact && <p className="card-intro">Contact completat dintr-o sursă publică secundară; verificarea oficială rămâne în curs.</p>}<dl>
-              <div><dt>Niveluri</dt><dd>{enrollment?.levels?.join(", ") || school.levels}</dd></div><div><dt>Proprietate</dt><dd>{school.ownership}</dd></div><div><dt>Localitate</dt><dd>{school.city}</dd></div><div><dt>Județ</dt><dd>{school.county}</dd></div><div><dt>Adresă</dt><dd>{school.address || "Nu este publicată"}</dd></div><div><dt>Telefon</dt><dd>{school.phone ? <a href={`tel:${school.phone}`}>{school.phone}</a> : "Nu este publicat"}</dd></div><div><dt>Email</dt><dd>{school.email ? <a href={`mailto:${school.email}`}>{school.email}</a> : "Nu este publicat"}</dd></div><div><dt>Cod SIIIR</dt><dd>{school.siiirCode}</dd></div>
+            <section className="facts-card"><h2>{hasSecondaryContact ? "Date publice de contact" : "Date oficiale"}</h2>{hasSecondaryContact && <p className="card-intro">{candidateAuditReady ? "Neverificat — nu s-a putut confirma din surse oficiale." : "Contact completat dintr-o sursă publică secundară; verificarea oficială rămâne în curs."}</p>}<dl>
+              <div><dt>Niveluri</dt><dd>{enrollment?.levels?.join(", ") || school.levels}</dd></div><div><dt>Proprietate</dt><dd>{school.ownership}</dd></div><div><dt>Localitate</dt><dd>{school.city}</dd></div><div><dt>Județ</dt><dd>{school.county}</dd></div><div><dt>Adresă</dt><dd>{school.address || "Nu este publicată"}{secondaryAddressUsed && candidateAuditReady && <small>Neverificat — nu s-a putut confirma din surse oficiale. <a href={secondaryContact!.sourceUrl} target="_blank" rel="noreferrer">Sursa</a> · Data consultării: {formatCandidateDate(secondaryContact!.checkedAt!)}</small>}</dd></div><div><dt>Telefon</dt><dd>{school.phone ? <a href={`tel:${school.phone}`}>{school.phone}</a> : "Nu este publicat"}{secondaryPhoneUsed && candidateAuditReady && <small>Neverificat — nu s-a putut confirma din surse oficiale. <a href={secondaryContact!.sourceUrl} target="_blank" rel="noreferrer">Sursa</a> · Data consultării: {formatCandidateDate(secondaryContact!.checkedAt!)}</small>}</dd></div><div><dt>Email</dt><dd>{school.email ? <a href={`mailto:${school.email}`}>{school.email}</a> : "Nu este publicat"}{secondaryEmailUsed && candidateAuditReady && <small>Neverificat — nu s-a putut confirma din surse oficiale. <a href={secondaryContact!.sourceUrl} target="_blank" rel="noreferrer">Sursa</a> · Data consultării: {formatCandidateDate(secondaryContact!.checkedAt!)}</small>}</dd></div>{candidateAuditReady && secondaryContact?.sourceType === "site_public_candidat" && <div><dt>Website</dt><dd><a href={secondaryContact.sourceUrl} target="_blank" rel="noreferrer">{secondaryContact.sourceDomain}</a><small>Neverificat — nu s-a putut confirma din surse oficiale. <a href={secondaryContact.sourceUrl} target="_blank" rel="noreferrer">Sursa</a> · Data consultării: {formatCandidateDate(secondaryContact.checkedAt!)}</small></dd></div>}<div><dt>Cod SIIIR</dt><dd>{school.siiirCode}</dd></div>
             </dl>{mapUrl && <a className="map-button" href={mapUrl} target="_blank" rel="noreferrer"><MapPin /> Vezi pe hartă <ExternalLink /></a>}</section>
 
             {history.length > 1 && <section className="facts-card history-card"><h2>Evoluția efectivelor</h2>{history.map((item) => <div className="history-row" key={item.schoolYear}><span>{item.schoolYear}</span><strong>{formatNumber(item.students)} elevi</strong><small>{formatClasses(item.classes)} clase</small></div>)}</section>}
