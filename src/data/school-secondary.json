@@ -30,7 +30,9 @@
     "phone": "0258 871 265",
     "email": "gsci2001@yahoo.com",
     "levelsAndSpecializations": "liceu tehnologic, ruta directă și ruta progresivă, zi și seral; domenii: chimie industrială, mecanică, electrotehnică, comerț, protecția mediului",
-    "facilities": "bibliotecă, laboratoare de fizică, chimie, biologie și tehnologice, ateliere de instruire practică și de producție, echipament sportiv"
+    "facilities": "bibliotecă, laboratoare de fizică, chimie, biologie și tehnologice, ateliere de instruire practică și de producție, echipament sportiv",
+    "identityVerified": true,
+    "checkedAt": "2026-12-21"
   },
   {
     "siiirCode": "0161100117",
@@ -50,7 +52,9 @@
     "confidence": "candidate",
     "phone": "0258 861 427",
     "levelsAndSpecializations": "învățământ primar, clasele P-VIII",
-    "facilities": "bibliotecă, laborator informatică, sală de clasă renovată, mobilier nou, catering pentru elevi"
+    "facilities": "bibliotecă, laborator informatică, sală de clasă renovată, mobilier nou, catering pentru elevi",
+    "identityVerified": true,
+    "checkedAt": "2026-12-21"
   },
   {
     "siiirCode": "0161102277",
