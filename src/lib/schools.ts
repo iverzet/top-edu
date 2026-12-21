@@ -6,6 +6,8 @@ export type SecondaryContact = {
   sourceDomain: string;
   sourceType: "autoritate_publica" | "director_educational" | "site_public_candidat";
   confidence: "candidate";
+  identityVerified?: boolean;
+  checkedAt?: string;
   address?: string;
   phone?: string;
   email?: string;
