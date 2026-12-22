@@ -16034,7 +16034,9 @@
     "sourceDomain": "scoala2bv.ro",
     "sourceType": "site_public_candidat",
     "confidence": "candidate",
-    "levelsAndSpecializations": "învățământ primar și secundar inferior"
+    "levelsAndSpecializations": "învățământ primar și secundar inferior",
+    "identityVerified": true,
+    "checkedAt": "2026-12-22"
   },
   {
     "siiirCode": "0861100242",
@@ -16236,7 +16238,9 @@
     "sourceType": "site_public_candidat",
     "confidence": "candidate",
     "levelsAndSpecializations": "clase pregătitoare, clase primare (I-IV), clase gimnaziale (V-VIII); curriculum național și curriculum la decizia școlii",
-    "facilities": "sală de sport modernă de 800 mp, bibliotecă cu fond de carte de peste 17.000 de volume, cabinet stomatologic, cabinet medical, cabinet psihologic, 31 săli de clasă dotate cu mobilier nou, calculatoare, videoproiectoare și camere web"
+    "facilities": "sală de sport modernă de 800 mp, bibliotecă cu fond de carte de peste 17.000 de volume, cabinet stomatologic, cabinet medical, cabinet psihologic, 31 săli de clasă dotate cu mobilier nou, calculatoare, videoproiectoare și camere web",
+    "identityVerified": true,
+    "checkedAt": "2026-12-22"
   },
   {
     "siiirCode": "0861100884",
@@ -16581,7 +16585,9 @@
     "phone": "0268 330700",
     "email": "scoalagenerala27@gmail.com",
     "levelsAndSpecializations": "clasa pregătitoare, învățământ primar, învățământ gimnazial; limba de predare: română",
-    "facilities": "cabinet psihopedagogic, cabinet medical"
+    "facilities": "cabinet psihopedagogic, cabinet medical",
+    "identityVerified": true,
+    "checkedAt": "2026-12-22"
   },
   {
     "siiirCode": "0861101858",
@@ -16631,7 +16637,9 @@
     "address": "Str. Lunga, Nr. 229, Braşov (Corp A); Str. Agricultorilor, Nr. 3, Braşov (Corp B); Str. Fagurului, Nr. 1, Braşov (Corp C)",
     "phone": "0268/510457; 0368/421802",
     "email": "scoala14bv@yahoo.com",
-    "levelsAndSpecializations": "învățământ gimnazial; programul „A doua șansă”"
+    "levelsAndSpecializations": "învățământ gimnazial; programul „A doua șansă”",
+    "identityVerified": true,
+    "checkedAt": "2026-12-22"
   },
   {
     "siiirCode": "0861102036",
