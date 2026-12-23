@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Find freely reusable school photos and verify them with DeepSeek Vision.
+"""Find image candidates for manual review by default. AI verification requires explicit opt-in.
 
 Sources:
   * Wikimedia Commons (works without a source token)
@@ -471,6 +471,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--min-balance", type=float, default=0.50, help="Hard stop before balance falls below this USD value")
     parser.add_argument("--check-balance-every", type=int, default=100)
     parser.add_argument("--overwrite", action="store_true")
+    parser.add_argument("--use-vision", action="store_true", help="Opt in to remote verification and API charges")
+    parser.add_argument("--review-out", type=Path, default=ROOT / ".local-review" / "images.json")
     parser.add_argument("--dry-run", action="store_true")
     return parser.parse_args()
 
@@ -482,7 +484,7 @@ def main() -> int:
     args = parse_args()
     deepseek_key = os.environ.get("DEEPSEEK_API_KEY", "").strip()
     mapillary_token = os.environ.get("MAPILLARY_ACCESS_TOKEN", "").strip()
-    if not deepseek_key:
+    if args.use_vision and not deepseek_key:
         print("Lipsește DEEPSEEK_API_KEY. Setează cheia numai în mediul local.", file=sys.stderr)
         return 2
     if args.source in ("all", "both", "mapillary") and not mapillary_token:
@@ -491,12 +493,18 @@ def main() -> int:
             return 2
         print("MAPILLARY_ACCESS_TOKEN lipsește; rulez Wikimedia Commons, KartaView și Panoramax.")
 
-    starting_balance = deepseek_balance(deepseek_key)
-    print(f"Sold DeepSeek la pornire: {starting_balance:.2f} USD; oprire la {args.min_balance:.2f} USD.")
-    if starting_balance <= args.min_balance:
-        print("Soldul disponibil a ajuns la limita de siguranță.", file=sys.stderr)
-        return 3
-
+    if args.use_vision:
+        starting_balance = deepseek_balance(deepseek_key)
+        print(f"Sold DeepSeek la pornire: {starting_balance:.2f} USD; oprire la {args.min_balance:.2f} USD.")
+        if starting_balance <= args.min_balance:
+            print("Soldul disponibil a ajuns la limita de siguranță.", file=sys.stderr)
+            return 3
+    
+    else:
+        if args.review_out.resolve().is_relative_to((ROOT / "src").resolve()) or args.review_out.resolve().is_relative_to((ROOT / "public").resolve()):
+            raise ValueError("Fișierul de verificare trebuie să rămână în afara datelor publice.")
+        review = json.loads(args.review_out.read_text(encoding="utf-8")) if args.review_out.exists() else {}
+        print("Mod fără AI. Fotografiile candidate rămân în dosarul de verificare.")
     schools = json.loads(SCHOOLS_PATH.read_text(encoding="utf-8-sig"))
     enrichment = json.loads(ENRICHMENT_PATH.read_text(encoding="utf-8-sig"))
     coordinates = {
@@ -516,7 +524,7 @@ def main() -> int:
             continue
         if code in attempts and not args.overwrite:
             continue
-        if processed and processed % max(1, args.check_balance_every) == 0:
+        if args.use_vision and processed and processed % max(1, args.check_balance_every) == 0:
             current_balance = deepseek_balance(deepseek_key)
             print(f"Sold după {processed} școli: {current_balance:.2f} USD")
             if current_balance <= args.min_balance:
@@ -549,6 +557,15 @@ def main() -> int:
 
         processed += 1
         print(f"[{code}] {school['name']}: {len(candidates)} candidate")
+        if not args.use_vision:
+            # Never persist temporary Mapillary image URLs, source tokens, or arbitrary descriptions.
+            safe = [{k: c[k] for k in ("source", "author", "license", "distanceMeters", "exactNameEvidence", "mapillaryImageId", "kartaviewImageId", "panoramaxImageId") if k in c} |
+                    {k: c[k] for k in ("sourceUrl", "licenseUrl") if (c.get(k) or "").startswith("https://") and "?" not in c[k]}
+                    for c in candidates]
+            if safe:
+                review[code] = {"school": school["name"], "status": "needs-review", "candidates": safe}
+                candidate_count += len(safe)
+            continue
         attempts[code] = {
             "attemptedAt": datetime.now(timezone.utc).isoformat(),
             "candidateCount": len(candidates),
@@ -592,6 +609,14 @@ def main() -> int:
                             **({"panoramaxImageId": candidate["panoramaxImageId"]} if candidate.get("panoramaxImageId") else {}),
                         }
 
+    if not args.use_vision:
+        if not args.dry_run:
+            args.review_out.parent.mkdir(parents=True, exist_ok=True)
+            tmp = args.review_out.with_suffix(".tmp")
+            tmp.write_text(json.dumps(review, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            tmp.replace(args.review_out)
+        print(f"Procesate {processed}, candidate {candidate_count}, publicate automat 0.")
+        return 0
     if not args.dry_run:
         OUTPUT_PATH.write_text(json.dumps(existing, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         ATTEMPTS_PATH.write_text(json.dumps(attempts, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

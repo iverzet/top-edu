@@ -49,14 +49,14 @@ Antetul CSV acceptat este `siiirCode,officialWebsite,vacanciesUrl,procurementUrl
 
 ## Fotografii reale verificate
 
-Fotografiile sunt căutate în Wikimedia Commons, KartaView/OpenStreetCam și Panoramax; Mapillary este opțional. Primele trei surse funcționează fără cheie și furnizează numai imagini cu licență reutilizabilă. DeepSeek Vision verifică maximum două imagini într-un singur apel, fără recunoaștere facială. Sunt publicate automat doar imaginile cu dovadă nominală directă sau, pentru fotografia stradală, cu distanță de maximum 25 m, indicii distinctive și scor de minimum `0.98`.
+Fotografiile sunt căutate în Wikimedia Commons, KartaView/OpenStreetCam și Panoramax; Mapillary este opțional. Primele trei surse funcționează fără cheie și furnizează numai imagini cu licență reutilizabilă. În mod implicit, `npm run images:import` colectează propunerile în `.local-review/images.json`, fără model AI, fără cheie și fără publicare. Verifică manual identitatea școlii, sursa și drepturile de reutilizare. Numai cu parametrul explicit `--use-vision`, DeepSeek Vision verifică maximum două imagini într-un singur apel, fără recunoaștere facială. Sunt publicate automat doar imaginile cu dovadă nominală directă sau, pentru fotografia stradală, cu distanță de maximum 25 m, indicii distinctive și scor de minimum `0.98`.
 
 Cheile rămân exclusiv în mediul local și nu se prefixează cu `NEXT_PUBLIC_`:
 
 ```powershell
 $env:DEEPSEEK_API_KEY="cheia-ta"
 $env:MAPILLARY_ACCESS_TOKEN="tokenul-gratuit-mapillary" # opțional
-npm run images:import -- --limit 25 --source all --batch-images 2 --min-balance 0.50
+npm run images:import -- --use-vision --limit 25 --source all --batch-images 2 --min-balance 0.50
 ```
 
 Pentru o probă numai din Wikimedia:
