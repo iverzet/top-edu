@@ -16207,6 +16207,16 @@
     "levelsAndSpecializations": "ciclul primar (corp A); ciclul gimnazial (corp B); clasa pregătitoare; Evaluare Națională clasa a VIII-a"
   },
   {
+    "siiirCode": "0861100771",
+    "schoolName": "Școala Gimnazială Nr. 30 Brașov",
+    "sourceUrl": "https://www.scoala30brasov.ro/",
+    "sourceDomain": "scoala30brasov.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "identityVerified": true,
+    "checkedAt": "2026-12-23"
+  },
+  {
     "siiirCode": "0861100812",
     "schoolName": "Grădinița cu Program Prelungit 'Primii Pași' Nr. 10 Brașov",
     "sourceUrl": "https://eduindex.ro/gradinite/gradinita-nr-10-brasov-primii-pasi/",
@@ -19373,6 +19383,16 @@
     "levelsAndSpecializations": "grădiniță cu program prelungit"
   },
   {
+    "siiirCode": "1061104296",
+    "schoolName": "ŞCOALA GIMNAZIALĂ SAT AMARA COMUNA BALTA ALBA",
+    "sourceUrl": "http://www.scoala-amara.ro/",
+    "sourceDomain": "scoala-amara.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "identityVerified": true,
+    "checkedAt": "2026-12-23"
+  },
+  {
     "siiirCode": "1061104355",
     "schoolName": "COLEGIUL NAŢIONAL \"ALEXANDRU VLAHUŢĂ\" MUNICIPIUL RÂMNICU SĂRAT",
     "sourceUrl": "https://infotescu.ro/scoli-buzau/colegiul-national-alexandru-vlahuta-ramnicu-sarat/",
@@ -21584,11 +21604,13 @@
   {
     "siiirCode": "1161103954",
     "schoolName": "LICEUL „MATHIAS HAMMER“ ANINA",
-    "sourceUrl": "https://aninamh.ro/",
+    "sourceUrl": "https://www.aninamh.ro",
     "sourceDomain": "aninamh.ro",
     "sourceType": "site_public_candidat",
     "confidence": "candidate",
-    "levelsAndSpecializations": "școală medie mixtă; școală profesională; liceu industrial; grup școlar industrial minier"
+    "levelsAndSpecializations": "școală medie mixtă; școală profesională; liceu industrial; grup școlar industrial minier",
+    "identityVerified": true,
+    "checkedAt": "2026-12-23"
   },
   {
     "siiirCode": "1161104001",
@@ -37491,7 +37513,7 @@
   {
     "siiirCode": "1961104382",
     "schoolName": "ȘCOALA GIMNAZIALĂ \"JÓSIKA MIKLÓS\" ATID",
-    "sourceUrl": "https://www.josika.ro/index.php/ro/",
+    "sourceUrl": "https://www.josika.ro",
     "sourceDomain": "josika.ro",
     "sourceType": "site_public_candidat",
     "confidence": "candidate",
@@ -37499,7 +37521,9 @@
     "phone": "0266 226 216",
     "email": "iskola@josika.ro",
     "levelsAndSpecializations": "învățământ primar și gimnazial; grădiniță (Grădinița din Crișeni); limba de predare maghiară",
-    "facilities": "after-school (napközi); autobuz școlar"
+    "facilities": "after-school (napközi); autobuz școlar",
+    "identityVerified": true,
+    "checkedAt": "2026-12-23"
   },
   {
     "siiirCode": "1961104432",
@@ -37838,6 +37862,16 @@
     "phone": "0266223068",
     "email": "sc.romanviktor@eduhr.ro",
     "levelsAndSpecializations": "școală primară"
+  },
+  {
+    "siiirCode": "1962100532",
+    "schoolName": "GRĂDINIȚA \"SZIVÁRVÁNY\" ATID",
+    "sourceUrl": "https://www.josika.ro",
+    "sourceDomain": "josika.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "identityVerified": true,
+    "checkedAt": "2026-12-23"
   },
   {
     "siiirCode": "1962100586",
@@ -47715,12 +47749,14 @@
   {
     "siiirCode": "2561102189",
     "schoolName": "COLEGIUL TEHNOLOGIC \"CONSTANTIN BRÂNCOVEANU\"",
-    "sourceUrl": "https://lic.baiadearama.ro/",
+    "sourceUrl": "https://lic.baiadearama.ro",
     "sourceDomain": "lic.baiadearama.ro",
     "sourceType": "site_public_candidat",
     "confidence": "candidate",
     "levelsAndSpecializations": "preșcolar, primar, gimnazial, liceal (zi și seral), profesional și postliceal; liceu de zi: Electric (Tehnician în instalații electrice), Mecanică (Tehnician mecanic pentru întreținere și reparații), Matematică-Informatică (profil Real), Științe ale Naturii (profil Real); învățământ profesional (3 ani): Mecanic auto, Lucrător în agroturism",
-    "facilities": "transport școlar gratuit, cerc de robotică, activități culturale și sportive, drumeții, excursii"
+    "facilities": "transport școlar gratuit, cerc de robotică, activități culturale și sportive, drumeții, excursii",
+    "identityVerified": true,
+    "checkedAt": "2026-12-23"
   },
   {
     "siiirCode": "2561102221",
@@ -55327,6 +55363,16 @@
     "facilities": "laboratoare inteligente (SmartLabs), teren de sport"
   },
   {
+    "siiirCode": "2961102174",
+    "schoolName": "ȘCOALA GIMNAZIALĂ \"RADU ȘI SEVERA NOVIAN\", COMUNA ADUNAȚI",
+    "sourceUrl": "https://www.scoalaadunati.ro",
+    "sourceDomain": "scoalaadunati.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "identityVerified": true,
+    "checkedAt": "2026-12-23"
+  },
+  {
     "siiirCode": "2961102183",
     "schoolName": "ȘCOALA GIMNAZIALĂ, COMUNA TINOSU",
     "sourceUrl": "https://www.scoalatinosu.ro/",
@@ -59425,11 +59471,13 @@
   {
     "siiirCode": "3161100625",
     "schoolName": "ȘCOALA GIMNAZIALĂ NR.1 AGHIREȘ",
-    "sourceUrl": "https://scaghires.ro/inscriere-invatamantul-primar-2025-2026/",
+    "sourceUrl": "https://scaghires.ro",
     "sourceDomain": "scaghires.ro",
     "sourceType": "site_public_candidat",
     "confidence": "candidate",
-    "levelsAndSpecializations": "învățământ primar"
+    "levelsAndSpecializations": "învățământ primar",
+    "identityVerified": true,
+    "checkedAt": "2026-12-23"
   },
   {
     "siiirCode": "3161100643",
@@ -61321,6 +61369,16 @@
     "sourceType": "site_public_candidat",
     "confidence": "candidate",
     "levelsAndSpecializations": "preșcolar, primar, gimnazial (clasele I-VIII); Școala Gimnazială Merghindeal coordonează ca structură subordonată Școala Primară Dealu Frumos"
+  },
+  {
+    "siiirCode": "3261101724",
+    "schoolName": "LICEUL \"AUGUST TREBONIU LAURIAN\" AGNITA",
+    "sourceUrl": "https://ctagnita.ro",
+    "sourceDomain": "ctagnita.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "identityVerified": true,
+    "checkedAt": "2026-12-23"
   },
   {
     "siiirCode": "3261101733",
@@ -63582,6 +63640,16 @@
     "sourceType": "site_public_candidat",
     "confidence": "candidate",
     "levelsAndSpecializations": "clasele II-IV, clasa a VIII-a"
+  },
+  {
+    "siiirCode": "3361103919",
+    "schoolName": "ȘCOALA GIMNAZIALĂ \"IOAN BĂNCESCU\" ADÂNCATA",
+    "sourceUrl": "https://ioan-bancescu-adancata.ro",
+    "sourceDomain": "ioan-bancescu-adancata.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "identityVerified": true,
+    "checkedAt": "2026-12-23"
   },
   {
     "siiirCode": "3361103928",
@@ -66663,6 +66731,16 @@
     "sourceType": "site_public_candidat",
     "confidence": "candidate",
     "levelsAndSpecializations": "grupe de pregătire pentru performanță la disciplinele limba și literatura română, matematică, biologie, chimie, fizică și astronomie și astrofizică; nivel gimnazial și liceal"
+  },
+  {
+    "siiirCode": "3431100221",
+    "schoolName": "CASA CORPULUI DIDACTIC TELEORMAN",
+    "sourceUrl": "https://ccd.isjtr.ro",
+    "sourceDomain": "ccd.isjtr.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "identityVerified": true,
+    "checkedAt": "2026-12-23"
   },
   {
     "siiirCode": "3441100895",
@@ -71936,6 +72014,16 @@
     "email": "scoalavaleateilor@yahoo.ro"
   },
   {
+    "siiirCode": "3661101528",
+    "schoolName": "LICEUL \"DIMITRIE CANTEMIR\" BABADAG",
+    "sourceUrl": "https://www.liceulbabadag.com",
+    "sourceDomain": "liceulbabadag.com",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "identityVerified": true,
+    "checkedAt": "2026-12-23"
+  },
+  {
     "siiirCode": "3661101537",
     "schoolName": "LICEUL TEHNOLOGIC \"BRAD SEGAL\" TULCEA",
     "sourceUrl": "https://liceulbradsegal.ro/",
@@ -75702,6 +75790,16 @@
     "sourceType": "site_public_candidat",
     "confidence": "candidate",
     "levelsAndSpecializations": "clasa a IX-a (învățământ liceal); domenii de pregătire: electric, electronică-automatizări, mecanică, protecția mediului"
+  },
+  {
+    "siiirCode": "3861100596",
+    "schoolName": "ȘCOALA GIMNAZIALĂ, COMUNA ALUNU",
+    "sourceUrl": "https://scoalagimnazialaalunu.ro/",
+    "sourceDomain": "scoalagimnazialaalunu.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "identityVerified": true,
+    "checkedAt": "2026-12-23"
   },
   {
     "siiirCode": "3861100601",
