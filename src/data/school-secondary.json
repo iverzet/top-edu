@@ -23606,7 +23606,9 @@
     "address": "Strada Taberei, nr.3, Cluj-Napoca, Cod postal 400512",
     "phone": "0264.562588",
     "email": "colegiulnapoca@yahoo.com",
-    "levelsAndSpecializations": "Învățământ liceal; Învățământ profesional"
+    "levelsAndSpecializations": "Învățământ liceal; Învățământ profesional",
+    "identityVerified": true,
+    "checkedAt": "2026-12-24"
   },
   {
     "siiirCode": "1261102897",
@@ -44597,7 +44599,9 @@
     "confidence": "candidate",
     "address": "Buftea, Cartier Studio, strada Intrarea Constructorului nr. 1",
     "levelsAndSpecializations": "Grădiniță cu program prelungit",
-    "facilities": "spații largi de joacă, clădire modernă construită în 2012, materiale adaptate și metode interactive"
+    "facilities": "spații largi de joacă, clădire modernă construită în 2012, materiale adaptate și metode interactive",
+    "identityVerified": true,
+    "checkedAt": "2026-12-24"
   },
   {
     "siiirCode": "2361202801",
@@ -46139,7 +46143,9 @@
     "confidence": "candidate",
     "address": "România - Maramureş, Baia Mare, str. Aleea Filaturii, nr. 2, CP 430011",
     "phone": "+40.262.274.176",
-    "email": "scoala18bm@yahoo.com"
+    "email": "scoala18bm@yahoo.com",
+    "identityVerified": true,
+    "checkedAt": "2026-12-24"
   },
   {
     "siiirCode": "2461101877",
@@ -83340,6 +83346,16 @@
     "phone": "0242346003",
     "email": "scoala1perisoru@yahoo.com",
     "levelsAndSpecializations": "învățământ preșcolar, învățământ primar (11 clase), învățământ gimnazial (9 clase)"
+  },
+  {
+    "siiirCode": "5161100647",
+    "schoolName": "COLEGIUL NAȚIONAL \"BARBU ȘTIRBEI\" CĂLĂRAȘI",
+    "sourceUrl": "https://cnbs.ro/",
+    "sourceDomain": "cnbs.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "identityVerified": true,
+    "checkedAt": "2026-12-24"
   },
   {
     "siiirCode": "5161100796",
