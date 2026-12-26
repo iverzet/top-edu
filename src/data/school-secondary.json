@@ -23586,6 +23586,16 @@
     "levelsAndSpecializations": "clasa pregătitoare, admitere liceu, ofertă educațională"
   },
   {
+    "siiirCode": "1261102793",
+    "schoolName": "GRĂDINIȚA CU PROGRAM PRELUNGIT \"POIENIȚA\" CLUJ-NAPOCA",
+    "sourceUrl": "https://gradinitapoienitacj.ro/",
+    "sourceDomain": "gradinitapoienitacj.ro",
+    "checkedAt": "2026-12-26",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "identityVerified": true
+  },
+  {
     "siiirCode": "1261102816",
     "schoolName": "LICEUL TEORETIC \"VICTOR BABEȘ\" CLUJ-NAPOCA",
     "sourceUrl": "http://www.liceulvictorbabescluj.ro/",
@@ -23991,12 +24001,14 @@
   {
     "siiirCode": "1261104022",
     "schoolName": "GRĂDINIȚA CU PROGRAM PRELUNGIT \"BAMBI\" CLUJ-NAPOCA",
-    "sourceUrl": "http://gradinitabambicj.ro/",
+    "sourceUrl": "https://gradinitabambicj.ro/",
     "sourceDomain": "gradinitabambicj.ro",
     "sourceType": "site_public_candidat",
     "confidence": "candidate",
     "levelsAndSpecializations": "Program prelungit; grupe: Albinuțele, Floricelele (Virágocskák), Fluturașii, Iepurașii (Nyuszikák), Mămăruțele, Ursuleții, Veverițele, Vrăbiuțele (Sediul Central); Albinuțele, Bobocii, Fluturașii, Mămăruțele (Structura 2); limbi de predare menționate: română și maghiară (denumiri de grupe în maghiară)",
-    "facilities": "cărți colorate, jucării, materiale didactice (creioane, aluat moale, foarfece), ieșiri în parc și vizite; nu sunt menționate laborator, bibliotecă, sală de sport, cantină, internat sau after-school"
+    "facilities": "cărți colorate, jucării, materiale didactice (creioane, aluat moale, foarfece), ieșiri în parc și vizite; nu sunt menționate laborator, bibliotecă, sală de sport, cantină, internat sau after-school",
+    "checkedAt": "2026-12-25",
+    "identityVerified": true
   },
   {
     "siiirCode": "1261104578",
@@ -25488,7 +25500,9 @@
     "sourceDomain": "centrul-scolar-albatros.ro",
     "sourceType": "site_public_candidat",
     "confidence": "candidate",
-    "levelsAndSpecializations": "învățământ liceal special (admitere în învățământul liceal special); examen național de bacalaureat"
+    "levelsAndSpecializations": "învățământ liceal special (admitere în învățământul liceal special); examen național de bacalaureat",
+    "checkedAt": "2026-12-25",
+    "identityVerified": true
   },
   {
     "siiirCode": "1361101293",
@@ -28489,6 +28503,16 @@
     "sourceType": "site_public_candidat",
     "confidence": "candidate",
     "levelsAndSpecializations": "învățământ preșcolar"
+  },
+  {
+    "siiirCode": "1561105683",
+    "schoolName": "ȘCOALA GIMNAZIALĂ GURA OCNIȚEI",
+    "sourceUrl": "https://scoala-gura-ocnitei.ro/",
+    "sourceDomain": "scoala-gura-ocnitei.ro",
+    "checkedAt": "2026-12-26",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "identityVerified": true
   },
   {
     "siiirCode": "1561105819",
@@ -40336,13 +40360,15 @@
   {
     "siiirCode": "2161100718",
     "schoolName": "ŞCOALA GIMNAZIALĂ PLATONEŞTI",
-    "sourceUrl": "https://scoalaeco.ro/il/scoala-gimnaziala-platonesti/",
-    "sourceDomain": "scoalaeco.ro",
-    "sourceType": "director_educational",
+    "sourceUrl": "https://scoalaplatonesti.ro/",
+    "sourceDomain": "scoalaplatonesti.ro",
+    "sourceType": "site_public_candidat",
     "confidence": "candidate",
     "address": "Strada FETESTI, Nr. 2, Cod postal: 927208",
     "phone": "0243279078",
-    "email": "sc_platonesti@yahoo.com"
+    "email": "sc_platonesti@yahoo.com",
+    "checkedAt": "2026-12-25",
+    "identityVerified": true
   },
   {
     "siiirCode": "2161100727",
@@ -40472,6 +40498,16 @@
     "sourceType": "site_public_candidat",
     "confidence": "candidate",
     "levelsAndSpecializations": "prescolari si elevi (învățământ preșcolar și gimnazial)"
+  },
+  {
+    "siiirCode": "2161101217",
+    "schoolName": "ŞCOALA GIMNAZIALĂ SĂVENI",
+    "sourceUrl": "https://scoalasaveni.ro/",
+    "sourceDomain": "scoalasaveni.ro",
+    "checkedAt": "2026-12-26",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "identityVerified": true
   },
   {
     "siiirCode": "2161101235",
@@ -61322,7 +61358,9 @@
     "confidence": "candidate",
     "address": "strada Brateiului nr. 6, Mediaș",
     "levelsAndSpecializations": "învățământ profesional și tehnic; clase de liceu tehnologic; structură: Școala Gimnazială Ighișu Nou",
-    "facilities": "20 săli de clasă, cantină, ateliere, sală de sport, laboratoare de informatică, laboratoare inteligente"
+    "facilities": "20 săli de clasă, cantină, ateliere, sală de sport, laboratoare de informatică, laboratoare inteligente",
+    "checkedAt": "2026-12-26",
+    "identityVerified": true
   },
   {
     "siiirCode": "3261101552",
@@ -71814,6 +71852,16 @@
     "email": "scsomova@yahoo.com"
   },
   {
+    "siiirCode": "3661100337",
+    "schoolName": "ȘCOALA PROFESIONALĂ \"DANUBIUS\" TULCEA",
+    "sourceUrl": "https://danubiustl.ro/",
+    "sourceDomain": "danubiustl.ro",
+    "checkedAt": "2026-12-26",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "identityVerified": true
+  },
+  {
     "siiirCode": "3661100382",
     "schoolName": "COLEGIUL ECONOMIC \"DELTA DUNĂRII\" TULCEA",
     "sourceUrl": "https://colegiuldeltadunarii.ro/",
@@ -72978,7 +73026,9 @@
     "sourceType": "site_public_candidat",
     "confidence": "candidate",
     "address": "com BOGDĂNIȚA, jud VASLUI",
-    "levelsAndSpecializations": "învățământ preșcolar (Grădinița Cepești, Grădinița Tunsești, Grădinița Coroiești), învățământ primar (Școala Primară Coroiești), învățământ gimnazial (Școala Gimnazială Nr. 1 Cepești, Școala Coroiești, Școala Tunsești)"
+    "levelsAndSpecializations": "învățământ preșcolar (Grădinița Cepești, Grădinița Tunsești, Grădinița Coroiești), învățământ primar (Școala Primară Coroiești), învățământ gimnazial (Școala Gimnazială Nr. 1 Cepești, Școala Coroiești, Școala Tunsești)",
+    "checkedAt": "2026-12-25",
+    "identityVerified": true
   },
   {
     "siiirCode": "3761107501",
@@ -77335,11 +77385,13 @@
   {
     "siiirCode": "3961100423",
     "schoolName": "ȘCOALA GIMNAZIALĂ \"ANGHEL SALIGNY\" FOCȘANI",
-    "sourceUrl": "https://scoala-asaligny.ro/",
-    "sourceDomain": "scoala-asaligny.ro",
+    "sourceUrl": "https://scoala5focsani.coresi20.ro/",
+    "sourceDomain": "scoala5focsani.coresi20.ro",
     "sourceType": "site_public_candidat",
     "confidence": "candidate",
-    "facilities": "bibliotecă, spații de joacă, teren sportiv, parcul școlii, asistență medicală, dotări de ultimă oră și aparatură performantă"
+    "facilities": "bibliotecă, spații de joacă, teren sportiv, parcul școlii, asistență medicală, dotări de ultimă oră și aparatură performantă",
+    "checkedAt": "2026-12-26",
+    "identityVerified": true
   },
   {
     "siiirCode": "3961100441",
@@ -83379,6 +83431,16 @@
     "address": "Vîlcelele, str. Florenta Albu, nr. 717, Călărași",
     "phone": "0242346633",
     "levelsAndSpecializations": "învățământ primar (13 clase), învățământ gimnazial (13 clase), grădiniță cu program prelungit nr. 1, grădiniță cu program normal nr. 2, clasă pregătitoare"
+  },
+  {
+    "siiirCode": "5161100864",
+    "schoolName": "ȘCOALA GIMNAZIALĂ \"MIRCEA NEDELCIU\" FUNDULEA",
+    "sourceUrl": "https://scoalanedelciu.ro/",
+    "sourceDomain": "scoalanedelciu.ro",
+    "checkedAt": "2026-12-26",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "identityVerified": true
   },
   {
     "siiirCode": "5161100923",
