@@ -23604,7 +23604,9 @@
     "confidence": "candidate",
     "phone": "0264598542",
     "email": "liceulvictorbabescluj@gmail.com",
-    "levelsAndSpecializations": "liceu zi, frecvență redusă, Școală Sanitară Postliceală (postliceală, gratuită, de stat)"
+    "levelsAndSpecializations": "liceu zi, frecvență redusă, Școală Sanitară Postliceală (postliceală, gratuită, de stat)",
+    "checkedAt": "2026-12-27",
+    "identityVerified": true
   },
   {
     "siiirCode": "1261102825",
@@ -44911,13 +44913,15 @@
   {
     "siiirCode": "2361203431",
     "schoolName": "LICEUL TEORETIC ”EXPLORE 100” MOGOȘOAIA",
-    "sourceUrl": "https://www.explore100.ro/liceul-teoretic-explore-100/",
+    "sourceUrl": "https://www.explore100.ro/",
     "sourceDomain": "explore100.ro",
     "sourceType": "site_public_candidat",
     "confidence": "candidate",
     "phone": "0722.110.221",
     "levelsAndSpecializations": "Grădiniță, școală primară, gimnaziu, liceu; filiera teoretică, specializarea „Științe ale naturii”; clasele a IX-a, a X-a, a XI-a și a XII-a",
-    "facilities": "Laborator de științe, laborator de informatică, patru săli de curs, cabinet de psihologie, cabinet medical, bibliotecă cu spațiu de informare/relaxare de peste 100 mp, curte de 1.800 mp"
+    "facilities": "Laborator de științe, laborator de informatică, patru săli de curs, cabinet de psihologie, cabinet medical, bibliotecă cu spațiu de informare/relaxare de peste 100 mp, curte de 1.800 mp",
+    "checkedAt": "2026-12-27",
+    "identityVerified": true
   },
   {
     "siiirCode": "2361203485",
@@ -53516,7 +53520,9 @@
     "sourceDomain": "scoalaizbiceni.ro",
     "sourceType": "site_public_candidat",
     "confidence": "candidate",
-    "levelsAndSpecializations": "preșcolar, primar, gimnazial"
+    "levelsAndSpecializations": "preșcolar, primar, gimnazial",
+    "checkedAt": "2026-12-27",
+    "identityVerified": true
   },
   {
     "siiirCode": "2861104413",
@@ -71699,13 +71705,15 @@
   {
     "siiirCode": "3562107255",
     "schoolName": "CREȘA NR.2 GIROC",
-    "sourceUrl": "https://scoalaeco.ro/tm/cresa-nr-2-giroc/",
-    "sourceDomain": "scoalaeco.ro",
-    "sourceType": "director_educational",
+    "sourceUrl": "https://liceulgiroc.ro/",
+    "sourceDomain": "liceulgiroc.ro",
+    "sourceType": "site_public_candidat",
     "confidence": "candidate",
     "address": "Strada TRANDAFIRILOR, Nr. 57, Cod postal: 307220",
     "phone": "0256395771",
-    "email": "scgiroc@yahoo.com"
+    "email": "scgiroc@yahoo.com",
+    "checkedAt": "2026-12-27",
+    "identityVerified": true
   },
   {
     "siiirCode": "3571100194",
@@ -85224,5 +85232,135 @@
     "phone": "0246239149",
     "email": "scoala_oinacu@yahoo.com",
     "levelsAndSpecializations": "program normal"
+  },
+  {
+    "siiirCode": "1061103562",
+    "schoolName": "ȘCOALA GIMNAZIALĂ COMUNA GLODEANU SILIȘTEA",
+    "sourceUrl": "https://www.scoalaglodeanusilistea.ro/",
+    "sourceDomain": "scoalaglodeanusilistea.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "checkedAt": "2026-12-27",
+    "identityVerified": true
+  },
+  {
+    "siiirCode": "1261100289",
+    "schoolName": "LICEUL TEORETIC \"ONISIFOR GHIBU\" CLUJ-NAPOCA",
+    "sourceUrl": "https://www.liceul-onisifor-ghibu.ro/",
+    "sourceDomain": "liceul-onisifor-ghibu.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "checkedAt": "2026-12-27",
+    "identityVerified": true
+  },
+  {
+    "siiirCode": "1352100391",
+    "schoolName": "CLUBUL COPIILOR NĂVODARI",
+    "sourceUrl": "http://www.palatulcopiilor-constanta.ro/clubul-copiilor-navodari.html",
+    "sourceDomain": "palatulcopiilor-constanta.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "checkedAt": "2026-12-27",
+    "identityVerified": true
+  },
+  {
+    "siiirCode": "1441100032",
+    "schoolName": "Centrul Județean de Resurse și de Asistență Educațională",
+    "sourceUrl": "https://www.cjraecovasna.ro/",
+    "sourceDomain": "cjraecovasna.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "checkedAt": "2026-12-27",
+    "identityVerified": true
+  },
+  {
+    "siiirCode": "1661206708",
+    "schoolName": "GRĂDINIȚA CU PROGRAM PRELUNGIT \"GIFTED KIDS ACADEMY\" CRAIOVA",
+    "sourceUrl": "http://www.gka.ro/",
+    "sourceDomain": "gka.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "checkedAt": "2026-12-27",
+    "identityVerified": true
+  },
+  {
+    "siiirCode": "1761100078",
+    "schoolName": "ȘCOALA GIMNAZIALĂ \"CONSTANTIN GH. MARINESCU\", MUNICIPIUL GALAȚI",
+    "sourceUrl": "https://www.scoala2galati.ro/",
+    "sourceDomain": "scoala2galati.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "checkedAt": "2026-12-27",
+    "identityVerified": true
+  },
+  {
+    "siiirCode": "1961103996",
+    "schoolName": "GRĂDINIŢA \"KIS HERCEG\" MIERCUREA CIUC",
+    "sourceUrl": "http://kishercegovoda.ro/",
+    "sourceDomain": "kishercegovoda.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "checkedAt": "2026-12-27",
+    "identityVerified": true
+  },
+  {
+    "siiirCode": "2091103629",
+    "schoolName": "UNIVERSITATEA DIN PETROȘANI",
+    "sourceUrl": "https://www.upet.ro/",
+    "sourceDomain": "upet.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "checkedAt": "2026-12-27",
+    "identityVerified": true
+  },
+  {
+    "siiirCode": "2241105006",
+    "schoolName": "CENTRUL JUDEȚEAN DE RESURSE ȘI ASISTENȚĂ EDUCAȚIONALĂ IAȘI",
+    "sourceUrl": "https://www.cjrae-iasi.ro/",
+    "sourceDomain": "cjrae-iasi.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "checkedAt": "2026-12-27",
+    "identityVerified": true
+  },
+  {
+    "siiirCode": "2462102209",
+    "schoolName": "GRĂDINIȚA CU PROGRAM NORMAL IADĂRA",
+    "sourceUrl": "https://www.sgmm.ro/",
+    "sourceDomain": "sgmm.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "checkedAt": "2026-12-27",
+    "identityVerified": true
+  },
+  {
+    "siiirCode": "2761100166",
+    "schoolName": "ȘCOALA GIMNAZIALĂ „ELENA CUZA”, MUNICIPIUL PIATRA-NEAMȚ",
+    "sourceUrl": "https://www.scoalaelenacuza.ro/",
+    "sourceDomain": "scoalaelenacuza.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "checkedAt": "2026-12-27",
+    "identityVerified": true
+  },
+  {
+    "siiirCode": "2961100249",
+    "schoolName": "GRĂDINIȚA CU PROGRAM PRELUNGIT NR. 9, MUNICIPIUL CÂMPINA",
+    "sourceUrl": "https://www.gradinita9campina.ro/",
+    "sourceDomain": "gradinita9campina.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "checkedAt": "2026-12-27",
+    "identityVerified": true
+  },
+  {
+    "siiirCode": "3162103827",
+    "schoolName": "GRĂDINIȚA CU PROGRAM NORMAL NR.1 CHEUD",
+    "sourceUrl": "https://www.scoalagimnazialanapradea.ro/",
+    "sourceDomain": "scoalagimnazialanapradea.ro",
+    "sourceType": "site_public_candidat",
+    "confidence": "candidate",
+    "checkedAt": "2026-12-27",
+    "identityVerified": true
   }
 ]
