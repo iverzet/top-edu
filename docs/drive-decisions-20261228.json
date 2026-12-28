@@ -1,0 +1,476 @@
+[
+  {
+    "siiirCode": "0862104843",
+    "field": "proiecte",
+    "sourceUrl": "https://edu.ro/sites/default/files/2026-10/Lista_intermediara_PRIMII.pdf",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "1062106624",
+    "field": "contact",
+    "sourceUrl": "https://buzauplus.ro/ghid/localitatea-mea/nehoiu/",
+    "result": "CONTACT_DEJA_EXISTENT_SAU_ISTORIC"
+  },
+  {
+    "siiirCode": "1261205093",
+    "field": "website",
+    "sourceUrl": "https://kinderland.ro/de/",
+    "result": "ECRAN_ANTI_BOT"
+  },
+  {
+    "siiirCode": "1261205093",
+    "field": "dotari",
+    "sourceUrl": "https://kinderland.ro/de/",
+    "result": "ECRAN_ANTI_BOT"
+  },
+  {
+    "siiirCode": "1162103158",
+    "field": "contact",
+    "sourceUrl": "https://resitanews.ro/ghid/localitatea-mea/otelu-rosu/",
+    "result": "CONTACT_DEJA_EXISTENT_SAU_ISTORIC"
+  },
+  {
+    "siiirCode": "1162103158",
+    "field": "dotari",
+    "sourceUrl": "https://www.licitatii-publice.ro/licitatie/CN1083048-dotarea-mobilier-materiale-didactice-echipamente-digitale-unitatilor",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "1361201879",
+    "field": "website",
+    "sourceUrl": "https://scoalabrancoveneasca.ro/contact/",
+    "result": "SURSĂ_INACCESIBILĂ"
+  },
+  {
+    "siiirCode": "1361201879",
+    "field": "rezultate_institutionale",
+    "sourceUrl": "https://aracip.eu/descarca/raee/4242",
+    "result": "PREGĂTIT_PR"
+  },
+  {
+    "siiirCode": "1462102139",
+    "field": "contact",
+    "sourceUrl": "https://sfantugheorgheonline.ro/ghid/localitatea-mea/sanzieni/",
+    "result": "CONTACT_DEJA_EXISTENT_SAU_ISTORIC"
+  },
+  {
+    "siiirCode": "1462102139",
+    "field": "proiecte",
+    "sourceUrl": "https://ghidulprimariilor.ro/businesses/primaria-sanzieni/",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "1671104645",
+    "field": "website",
+    "sourceUrl": "https://palatulcopiilorcraiova.ro/wp-content/uploads/2025/09/grafic-sedinte-cu-parintii-site-1.pdf",
+    "result": "SURSĂ_INACCESIBILĂ"
+  },
+  {
+    "siiirCode": "1671104645",
+    "field": "dotari",
+    "sourceUrl": "https://palatulcopiilorcraiova.ro/wp-content/uploads/2025/09/grafic-sedinte-cu-parintii-site-1.pdf",
+    "result": "SURSĂ_INACCESIBILĂ"
+  },
+  {
+    "siiirCode": "1862106996",
+    "field": "contact",
+    "sourceUrl": "http://isjgorj.ro/resurse/wp-content/uploads/2017/12/Basmul-copilariei-2017-8.pdf",
+    "result": "CONFLICT"
+  },
+  {
+    "siiirCode": "1862106996",
+    "field": "stiri",
+    "sourceUrl": "https://primariarovinari.ro/wp-content/uploads/2026/08/ANUNT-INGRIJITOR.pdf",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "1761104376",
+    "field": "stiri",
+    "sourceUrl": "https://www.jandarmeriagalati.ro/author/relatiipublice/",
+    "result": "DOVADĂ_INSTITUȚIONALĂ_SPECIFICĂ_INSUFICIENTĂ"
+  },
+  {
+    "siiirCode": "1761104376",
+    "field": "contact",
+    "sourceUrl": "https://posturi.gov.ro/wp-content/uploads/2026/10/j_40502_c_3301_anunt_807568.docx",
+    "result": "CONFLICT"
+  },
+  {
+    "siiirCode": "2062101883",
+    "field": "dotari",
+    "sourceUrl": "https://aracip.eu/descarca/raee/4824",
+    "result": "CONFLICT"
+  },
+  {
+    "siiirCode": "2062101883",
+    "field": "proiecte",
+    "sourceUrl": "https://liceulretezat.ro/wp-content/uploads/2022/09/PAS-LT-RETEZAT-URICANI-2019-2025.pdf",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "1962100369",
+    "field": "contact",
+    "sourceUrl": "https://posturi.gov.ro/joburi/secretar-90/",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "2361203381",
+    "field": "contact",
+    "sourceUrl": "https://aracip.eu/storage/app/media/Documente/Hotarari%20evaluare/Hotarari%20evaluare%202021/HOT%C4%82R%C3%82RE%20ARACIP%20nr.%2016%20-%202021.pdf",
+    "result": "CONTACT_DEJA_EXISTENT_SAU_ISTORIC"
+  },
+  {
+    "siiirCode": "2361203381",
+    "field": "rezultate_institutionale",
+    "sourceUrl": "https://infocons.ro/cum-verifici-daca-o-gradinita-particulara-este-acreditata-consulta-registrul-national-al-unitatilor-de-invatamant-preuniversitar-acreditate-infocons-te-informeaza/",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "2261204587",
+    "field": "website",
+    "sourceUrl": "http://www.gradinitakitty.ro/",
+    "result": "ECRAN_ANTI_BOT"
+  },
+  {
+    "siiirCode": "2261204587",
+    "field": "contact",
+    "sourceUrl": "https://isjiasi.ro/wp-content/uploads/2026/11/inv.-privat-2026-2027.pdf",
+    "result": "CONTACT_DEJA_EXISTENT_SAU_ISTORIC"
+  },
+  {
+    "siiirCode": "2261204587",
+    "field": "dotari",
+    "sourceUrl": "https://aracip.eu/descarca/raee/2224",
+    "result": "CONFLICT"
+  },
+  {
+    "siiirCode": "2462102503",
+    "field": "website",
+    "sourceUrl": "https://scoalaremeteachioarului.ro/wp-content/uploads/2026/02/ROF-Scoala-2025-2026.pdf",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "2662103288",
+    "field": "contact",
+    "sourceUrl": "https://targumuresnews.ro/utile/localitate/iernut/",
+    "result": "CONTACT_DEJA_EXISTENT_SAU_ISTORIC"
+  },
+  {
+    "siiirCode": "2761102521",
+    "field": "proiecte",
+    "sourceUrl": "https://primariaroman.ro/wp-content/uploads/2025/05/114-Anexa-Acord-V.-Sav-Concurs-antreprenor.pdf",
+    "result": "PREGĂTIT_PR"
+  },
+  {
+    "siiirCode": "2761102521",
+    "field": "rezultate_institutionale",
+    "sourceUrl": "https://aracip.eu/descarca/raee/2987",
+    "result": "PREGĂTIT_PR"
+  },
+  {
+    "siiirCode": "2861100178",
+    "field": "proiecte",
+    "sourceUrl": "https://teachforromania.org/gala-2026/",
+    "result": "SURSĂ_INACCESIBILĂ"
+  },
+  {
+    "siiirCode": "2861100178",
+    "field": "contact",
+    "sourceUrl": "https://slatinanews.ro/utile/localitate/orlea/",
+    "result": "CONTACT_DEJA_EXISTENT_SAU_ISTORIC"
+  },
+  {
+    "siiirCode": "2962105503",
+    "field": "dotari",
+    "sourceUrl": "https://aracip.eu/descarca/raee/3474",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "2962105503",
+    "field": "contact",
+    "sourceUrl": "https://ploiestionline.ro/ghid/localitatea-mea/filipestii-de-padure/",
+    "result": "CONTACT_DEJA_EXISTENT_SAU_ISTORIC"
+  },
+  {
+    "siiirCode": "3261203638",
+    "field": "website",
+    "sourceUrl": "http://gradinitaparticularasibiu.ro/",
+    "result": "PREGĂTIT_PR"
+  },
+  {
+    "siiirCode": "3261203638",
+    "field": "dotari",
+    "sourceUrl": "https://aracip.eu/descarca/raee/2833",
+    "result": "PREGĂTIT_PR"
+  },
+  {
+    "siiirCode": "3261203638",
+    "field": "contact",
+    "sourceUrl": "https://aracip.eu/descarca/raee/2833",
+    "result": "CONFLICT"
+  },
+  {
+    "siiirCode": "3161104457",
+    "field": "contact",
+    "sourceUrl": "https://zalauonline.ro/ghid/localitatea-mea/salatig/",
+    "result": "CONTACT_DEJA_EXISTENT_SAU_ISTORIC"
+  },
+  {
+    "siiirCode": "3161104457",
+    "field": "rezultate_institutionale",
+    "sourceUrl": "https://ro.wikipedia.org/wiki/S%C4%83l%C4%83%C8%9Big,_S%C4%83laj",
+    "result": "DOVADĂ_INSTITUȚIONALĂ_SPECIFICĂ_INSUFICIENTĂ"
+  },
+  {
+    "siiirCode": "3061201906",
+    "field": "website",
+    "sourceUrl": "https://univ-henricoanda.ro/categorie/invatamant-postliceal/",
+    "result": "SURSĂ_INACCESIBILĂ"
+  },
+  {
+    "siiirCode": "3061201906",
+    "field": "dotari",
+    "sourceUrl": "https://univ-henricoanda.ro/wp-content/uploads/2023/04/SP-Oferta-educationala-2022-2023.pdf",
+    "result": "SURSĂ_INACCESIBILĂ"
+  },
+  {
+    "siiirCode": "3351108254",
+    "field": "website",
+    "sourceUrl": "https://ccfalticeni.ro/program/",
+    "result": "PREGĂTIT_PR"
+  },
+  {
+    "siiirCode": "3351108254",
+    "field": "proiecte",
+    "sourceUrl": "http://ccfalticeni.ro/wp-content/uploads/2018/11/PDI.pdf",
+    "result": "PREGĂTIT_PR"
+  },
+  {
+    "siiirCode": "3351108254",
+    "field": "stiri",
+    "sourceUrl": "https://www.falticeni.ro/proiecte/2023/proiect%20asociere%20CL%20Clubul%20Copiilor%2012.10.2023.pdf",
+    "result": "SURSĂ_INACCESIBILĂ"
+  },
+  {
+    "siiirCode": "3561100786",
+    "field": "website",
+    "sourceUrl": "http://liceulromulusparaschivoiu.ro/",
+    "result": "PREGĂTIT_PR"
+  },
+  {
+    "siiirCode": "3561100786",
+    "field": "rezultate_institutionale",
+    "sourceUrl": "https://aracip.eu/descarca/raee/4570",
+    "result": "PREGĂTIT_PR"
+  },
+  {
+    "siiirCode": "3862104121",
+    "field": "rezultate_institutionale",
+    "sourceUrl": "https://valceanews.ro/ghid-local/rezultate-examene-2026/",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "3962101234",
+    "field": "contact",
+    "sourceUrl": "https://focsanionline.ro/ghid/localitatea-mea/marasesti/",
+    "result": "CONTACT_DEJA_EXISTENT_SAU_ISTORIC"
+  },
+  {
+    "siiirCode": "3962101234",
+    "field": "proiecte",
+    "sourceUrl": "https://www.edu.ro/sites/default/files/_fi%C8%99iere/Minister/2023/PNRR/PNRAS_II/R2_S2/liste_beneficiari/Lista_initiala_eligibilitate_cereri_PNRAS_R2_S2.pdf",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "3762107139",
+    "field": "dotari",
+    "sourceUrl": "https://www.licitatii-publice.ro/licitatie/SCN1143634-furnizare-mobilier-cadrul-proiectului-dotarea-mobilier-materiale",
+    "result": "DOVADĂ_INSTITUȚIONALĂ_SPECIFICĂ_INSUFICIENTĂ"
+  },
+  {
+    "siiirCode": "3762107139",
+    "field": "proiecte",
+    "sourceUrl": "https://www.licitatii-publice.ro/licitatie/SCN1135444-furnizare-echipamente-digitale-cadrul-proiectului-dotarea-mobilier",
+    "result": "DOVADĂ_INSTITUȚIONALĂ_SPECIFICĂ_INSUFICIENTĂ"
+  },
+  {
+    "siiirCode": "0862103738",
+    "field": "contact",
+    "sourceUrl": "https://sctarlungeni.ro/wp-content/uploads/2021/12/PDI-Scoala-Gimnaziala-Tarlungeni1.pdf",
+    "result": "CONTACT_DEJA_EXISTENT_SAU_ISTORIC"
+  },
+  {
+    "siiirCode": "0862103738",
+    "field": "proiecte",
+    "sourceUrl": "http://comunatarlungeni.ro/wp-content/uploads/2023/10/06-ANUNT-s.pdf",
+    "result": "SURSĂ_INACCESIBILĂ"
+  },
+  {
+    "siiirCode": "1062107417",
+    "field": "contact",
+    "sourceUrl": "https://buzauplus.ro/ghid/localitatea-mea/nehoiu/",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "1261205975",
+    "field": "rezultate_institutionale",
+    "sourceUrl": "https://aracip.eu/en/descarca/raee/3444",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "1261205975",
+    "field": "website",
+    "sourceUrl": "https://montessoriacademy.ro/",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "1361205693",
+    "field": "dotari",
+    "sourceUrl": "https://aracip.eu/descarca/raee/4332",
+    "result": "PREGĂTIT_PR"
+  },
+  {
+    "siiirCode": "1361205693",
+    "field": "rezultate_institutionale",
+    "sourceUrl": "https://aracip.eu/descarca/raee/4332",
+    "result": "PREGĂTIT_PR"
+  },
+  {
+    "siiirCode": "1462102112",
+    "field": "contact",
+    "sourceUrl": "https://sfantugheorgheonline.ro/ghid/localitatea-mea/sanzieni/",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "1462102112",
+    "field": "dotari",
+    "sourceUrl": "https://kvmt.ro/fileman/Uploads/monitor/03_hatarozatok/2025/02/ro/45_2025.pdf",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "1562102499",
+    "field": "rezultate_institutionale",
+    "sourceUrl": "https://isj-db.ro/public/static/files/admitere/2024/Scoli_pentru_ADLIC.pdf",
+    "result": "PREGĂTIT_PR"
+  },
+  {
+    "siiirCode": "1652103702",
+    "field": "contact",
+    "sourceUrl": "https://notaprof.ro/alte-institutii/?page=5",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "1652103702",
+    "field": "proiecte",
+    "sourceUrl": "http://www.ie.ucv.ro/Acreditari_Evaluari_PS/Documente%20Ingineria%20Electrica%20si%20Calculatoare/CV-cadre-didactice-IEC.pdf",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "1862105199",
+    "field": "website",
+    "sourceUrl": "https://gradinitarovinari.ro/wp-content/uploads/2022/01/PLAN_MANAGERIAL_2021-2022.pdf",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "1862105199",
+    "field": "proiecte",
+    "sourceUrl": "http://isjgorj.ro/resurse/wp-content/uploads/2017/12/Basmul-copilariei-2017-8.pdf",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "1762104028",
+    "field": "contact",
+    "sourceUrl": "https://posturi.gov.ro/wp-content/uploads/2026/10/j_40502_c_3301_anunt_807568.docx",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "1762104028",
+    "field": "stiri",
+    "sourceUrl": "https://posturi.gov.ro/wp-content/uploads/2026/10/j_40502_c_3301_anunt_807568.docx",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "2061100588",
+    "field": "proiecte",
+    "sourceUrl": "https://hd.prefectura.mai.gov.ro/wp-content/uploads/sites/53/2024/05/BI_nr.19_2024.pdf",
+    "result": "PREGĂTIT_PR"
+  },
+  {
+    "siiirCode": "1962100396",
+    "field": "stiri",
+    "sourceUrl": "https://posturi.gov.ro/joburi/secretar-90/",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "2361203535",
+    "field": "rezultate_institutionale",
+    "sourceUrl": "https://aracip.eu/descarca/raee/4743",
+    "result": "PREGĂTIT_PR"
+  },
+  {
+    "siiirCode": "2261206268",
+    "field": "rezultate_institutionale",
+    "sourceUrl": "https://aracip.eu/descarca/raee/2722",
+    "result": "PREGĂTIT_PR"
+  },
+  {
+    "siiirCode": "2261206268",
+    "field": "contact",
+    "sourceUrl": "https://isjiasi.ro/wp-content/uploads/2024/10/retea-2018-2019_particular.pdf",
+    "result": "CONTACT_DEJA_EXISTENT_SAU_ISTORIC"
+  },
+  {
+    "siiirCode": "2461103418",
+    "field": "proiecte",
+    "sourceUrl": "https://uur.ro/despre-noi/planul-de-actiuni-proiecte-culturale-ale-uur-pe-anul-2025/",
+    "result": "PREGĂTIT_PR"
+  },
+  {
+    "siiirCode": "2461103418",
+    "field": "rezultate_institutionale",
+    "sourceUrl": "https://isj.sv.edu.ro/onluc/index.php/concurenti/repartizarea-pe-sali-a-candidatilor",
+    "result": "SURSĂ_INACCESIBILĂ"
+  },
+  {
+    "siiirCode": "2662103252",
+    "field": "proiecte",
+    "sourceUrl": "https://blog.libris.ro/2022/11/01/carteteca-o-singura-carte-sanse-infinite/",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "2762101497",
+    "field": "dotari",
+    "sourceUrl": "https://www.licitatii-publice.ro/licitatie/SCN1165190-dotari-reabilitare-modernizare-extindere-dotare-scoala-carol",
+    "result": "DOVADĂ_INSTITUȚIONALĂ_SPECIFICĂ_INSUFICIENTĂ"
+  },
+  {
+    "siiirCode": "2762101497",
+    "field": "dotari",
+    "sourceUrl": "https://primariaroman.ro/wp-content/uploads/2025/03/Raport-de-activitate-pentru-anul-2024-al-Primarului-Municipiului-Roman.pdf",
+    "result": "PREGĂTIT_PR"
+  },
+  {
+    "siiirCode": "2862104232",
+    "field": "stiri",
+    "sourceUrl": "https://teachforromania.org/gala-2026/",
+    "result": "CANDIDAT"
+  },
+  {
+    "siiirCode": "2961102495",
+    "field": "website",
+    "sourceUrl": "https://www.teoreticfilipesti.ro/files2025-2026/ROF Liceul Teoretic actualizare ianuarie 2026.pdf",
+    "result": "PREGĂTIT_PR"
+  },
+  {
+    "siiirCode": "2961102495",
+    "field": "rezultate_institutionale",
+    "sourceUrl": "https://www.teoreticfilipesti.ro/files2025-2026/ROF Liceul Teoretic actualizare ianuarie 2026.pdf",
+    "result": "PREGĂTIT_PR"
+  },
+  {
+    "siiirCode": "3261203932",
+    "field": "rezultate_institutionale",
+    "sourceUrl": "https://www.sibiu.ro/ro2/hotarari/prohot2021/26.08.2021/12.pdf",
+    "result": "PREGĂTIT_PR"
+  }
+]
