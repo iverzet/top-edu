@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { schools } from "@/lib/schools";
 import { profileVariantKinds } from "@/lib/profile-variants";
 import { getVerifiedSchoolImage } from "@/lib/school-images";
+import { getExtensionUpdatedAt } from "@/lib/school-extensions";
 
 const SITE_URL = "https://www.top-edu.ro";
 
@@ -21,9 +22,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...profileVariantKinds.map((kind) => ({ url: `${SITE_URL}/profiluri/${kind}`, lastModified: updated, changeFrequency: "monthly" as const, priority: 0.6 })),
     ...schools.map((school) => {
       const image = getVerifiedSchoolImage(school.siiirCode);
+      const extensionUpdatedAt = getExtensionUpdatedAt(school.siiirCode);
       return {
         url: `${SITE_URL}/scoli/${school.slug}`,
-        lastModified: updated,
+        lastModified: extensionUpdatedAt ? new Date(`${extensionUpdatedAt}T00:00:00.000Z`) : updated,
         changeFrequency: "monthly" as const,
         priority: 0.5,
         ...(image?.imageUrl ? { images: [`${SITE_URL}${image.imageUrl}`] } : {}),

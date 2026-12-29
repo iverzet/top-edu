@@ -11,6 +11,17 @@ const nextConfig: NextConfig = {
     ],
   },
   turbopack: { root: process.cwd() },
+  async headers() {
+    return [
+      {
+        // School profiles are static data baked in at build time.
+        source: "/scoli/:slug",
+        headers: [
+          { key: "Cache-Control", value: "public, s-maxage=86400, stale-while-revalidate=604800" },
+        ],
+      },
+    ];
+  },
 };
 
 export default nextConfig;

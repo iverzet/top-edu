@@ -1,0 +1,311 @@
+{
+  "1261105023": {
+    "officialWebsite": {
+      "checkedAt": "2026-12-29",
+      "schoolYear": "2025-2026",
+      "sourceUrls": [
+        "https://e-racovita.ro/"
+      ],
+      "value": "https://e-racovita.ro"
+    },
+    "siiirCode": "1261105023",
+    "updatedAt": "2026-12-29",
+    "verifiedFields": [
+      {
+        "checkedAt": "2026-12-29",
+        "field": "denumire",
+        "sourceUrls": [
+          "https://data.gov.ro/dataset/69392a50-5750-4a54-90c1-d461de44da6d/resource/280d52b6-4c5e-489d-9b48-3dd8961f56e0/download/101_claudia.teodorescu_2025-10-08-14_26_03.055.xlsx",
+          "https://www.isjcj.ro/wp-content/uploads/2025/03/Criterii-specifice-2025_.pdf"
+        ]
+      },
+      {
+        "checkedAt": "2026-12-29",
+        "field": "cod_SIIIR",
+        "sourceUrls": [
+          "https://admitere.edu.ro/Pages/Scoli.aspx?jud=12",
+          "https://data.gov.ro/dataset/69392a50-5750-4a54-90c1-d461de44da6d/resource/280d52b6-4c5e-489d-9b48-3dd8961f56e0/download/101_claudia.teodorescu_2025-10-08-14_26_03.055.xlsx"
+        ]
+      },
+      {
+        "checkedAt": "2026-12-29",
+        "field": "tip_localitate_judet",
+        "sourceUrls": [
+          "https://data.gov.ro/dataset/69392a50-5750-4a54-90c1-d461de44da6d/resource/280d52b6-4c5e-489d-9b48-3dd8961f56e0/download/101_claudia.teodorescu_2025-10-08-14_26_03.055.xlsx",
+          "https://e-racovita.ro/"
+        ]
+      }
+    ]
+  },
+  "1561101168": {
+    "identityHistory": [
+      {
+        "checkedAt": "2026-12-29",
+        "description": "Ciorănescu a pierdut PJ-ul în 2025-2026; codul ei vechi rămâne istoric, nu se șterge",
+        "schoolYear": "2025-2026",
+        "sourceUrls": [
+          "https://www.gazetadambovitei.ro/stiri-generale/mai-multe-scoli-din-judet-isi-pierd-personalitatea-juridica-aceasta-nu-are-efecte-asupra-elevilor-si-profesorilor-ci-doar-asupra-functiilor-de-conducere/",
+          "https://ltta.ro/"
+        ],
+        "type": "structura_noua"
+      }
+    ],
+    "officialWebsite": {
+      "checkedAt": "2026-12-29",
+      "schoolYear": "2025-2026",
+      "sourceUrls": [
+        "https://ltta.ro/"
+      ],
+      "value": "https://ltta.ro"
+    },
+    "relation": {
+      "checkedAt": "2026-12-29",
+      "note": "PJ din 2025-2026 cu structura arondată Liceul Tehnologic „Nicolae Ciorănescu” Târgoviște",
+      "role": "PJ",
+      "schoolYear": "2025-2026",
+      "sourceUrls": [
+        "https://www.gazetadambovitei.ro/stiri-generale/mai-multe-scoli-din-judet-isi-pierd-personalitatea-juridica-aceasta-nu-are-efecte-asupra-elevilor-si-profesorilor-ci-doar-asupra-functiilor-de-conducere/",
+        "https://ltta.ro/"
+      ],
+      "structures": [
+        {
+          "checkedAt": "2026-12-29",
+          "name": "Liceul Tehnologic „Nicolae Ciorănescu” Târgoviște",
+          "siiirCode": null,
+          "sinceSchoolYear": "2025-2026",
+          "slug": "liceul-tehnologic-nicolae-cioranescu-targoviste-100018",
+          "sourceUrls": [
+            "https://www.gazetadambovitei.ro/stiri-generale/mai-multe-scoli-din-judet-isi-pierd-personalitatea-juridica-aceasta-nu-are-efecte-asupra-elevilor-si-profesorilor-ci-doar-asupra-functiilor-de-conducere/",
+            "https://ltta.ro/"
+          ]
+        }
+      ]
+    },
+    "siiirCode": "1561101168",
+    "updatedAt": "2026-12-29",
+    "verifiedFields": [
+      {
+        "checkedAt": "2026-12-29",
+        "field": "denumire",
+        "sourceUrls": [
+          "https://data.gov.ro/dataset/69392a50-5750-4a54-90c1-d461de44da6d/resource/280d52b6-4c5e-489d-9b48-3dd8961f56e0/download/101_claudia.teodorescu_2025-10-08-14_26_03.055.xlsx",
+          "https://www.isj-db.ro/public/public/upload/manager/files/DIVERSE/RETEA_SCOLARA_2025_2026.pdf"
+        ]
+      },
+      {
+        "checkedAt": "2026-12-29",
+        "field": "tip_localitate_judet",
+        "sourceUrls": [
+          "https://data.gov.ro/dataset/69392a50-5750-4a54-90c1-d461de44da6d/resource/280d52b6-4c5e-489d-9b48-3dd8961f56e0/download/101_claudia.teodorescu_2025-10-08-14_26_03.055.xlsx",
+          "https://ltta.ro/contact/"
+        ]
+      },
+      {
+        "checkedAt": "2026-12-29",
+        "field": "adresa",
+        "sourceUrls": [
+          "https://data.gov.ro/dataset/69392a50-5750-4a54-90c1-d461de44da6d/resource/280d52b6-4c5e-489d-9b48-3dd8961f56e0/download/101_claudia.teodorescu_2025-10-08-14_26_03.055.xlsx",
+          "https://ltta.ro/contact/"
+        ]
+      }
+    ]
+  },
+  "1561105724": {
+    "identityHistory": [
+      {
+        "checkedAt": "2026-12-29",
+        "description": "Structuri adăugate în 2025-2026; istoric păstrat",
+        "schoolYear": "2025-2026",
+        "sourceUrls": [
+          "https://legislatie.just.ro/Public/DetaliiDocument/301308",
+          "https://www.gazetadambovitei.ro/stiri-generale/mai-multe-scoli-din-judet-isi-pierd-personalitatea-juridica-aceasta-nu-are-efecte-asupra-elevilor-si-profesorilor-ci-doar-asupra-functiilor-de-conducere/"
+        ],
+        "type": "structura_noua"
+      }
+    ],
+    "offers": [
+      {
+        "checkedAt": "2026-12-29",
+        "label": "Primar, gimnazial; din 2025-2026 gimnazial program sportiv integrat atletism (autorizație provizorie)",
+        "schoolYear": "2025-2026",
+        "sourceUrls": [
+          "https://legislatie.just.ro/Public/DetaliiDocument/301308",
+          "https://data.gov.ro/dataset/69392a50-5750-4a54-90c1-d461de44da6d/resource/280d52b6-4c5e-489d-9b48-3dd8961f56e0/download/101_claudia.teodorescu_2025-10-08-14_26_03.055.xlsx"
+        ]
+      }
+    ],
+    "officialWebsite": {
+      "checkedAt": "2026-12-29",
+      "schoolYear": "2025-2026",
+      "sourceUrls": [
+        "https://scoalasmarandagheorghiu.ro/"
+      ],
+      "value": "https://scoalasmarandagheorghiu.ro"
+    },
+    "relation": {
+      "checkedAt": "2026-12-29",
+      "note": "PJ cu structuri: Școala Gimnazială „Grigore Alexandrescu”, GPP Nr.3 Târgoviște, GPN „Carmen Sylva” Târgoviște (2025-2026)",
+      "role": "PJ",
+      "schoolYear": "2025-2026",
+      "sourceUrls": [
+        "https://legislatie.just.ro/Public/DetaliiDocument/301308",
+        "https://www.gazetadambovitei.ro/stiri-generale/mai-multe-scoli-din-judet-isi-pierd-personalitatea-juridica-aceasta-nu-are-efecte-asupra-elevilor-si-profesorilor-ci-doar-asupra-functiilor-de-conducere/"
+      ],
+      "structures": [
+        {
+          "checkedAt": "2026-12-29",
+          "name": "Școala Gimnazială „Grigore Alexandrescu” Târgoviște",
+          "siiirCode": null,
+          "sinceSchoolYear": "2025-2026",
+          "slug": "scoala-gimnaziala-grigore-alexandrescu-targoviste-101652",
+          "sourceUrls": [
+            "https://legislatie.just.ro/Public/DetaliiDocument/301308",
+            "https://www.gazetadambovitei.ro/stiri-generale/mai-multe-scoli-din-judet-isi-pierd-personalitatea-juridica-aceasta-nu-are-efecte-asupra-elevilor-si-profesorilor-ci-doar-asupra-functiilor-de-conducere/"
+          ]
+        },
+        {
+          "checkedAt": "2026-12-29",
+          "name": "Grădinița cu Program Prelungit Nr. 3 Târgoviște",
+          "siiirCode": null,
+          "sinceSchoolYear": "2025-2026",
+          "slug": "gradinita-cu-program-prelungit-nr-3-targoviste-105647",
+          "sourceUrls": [
+            "https://legislatie.just.ro/Public/DetaliiDocument/301308",
+            "https://www.gazetadambovitei.ro/stiri-generale/mai-multe-scoli-din-judet-isi-pierd-personalitatea-juridica-aceasta-nu-are-efecte-asupra-elevilor-si-profesorilor-ci-doar-asupra-functiilor-de-conducere/"
+          ]
+        },
+        {
+          "checkedAt": "2026-12-29",
+          "name": "Grădinița cu Program Normal „Carmen Sylva” Târgoviște",
+          "siiirCode": null,
+          "sinceSchoolYear": "2025-2026",
+          "slug": "gradinita-cu-program-normal-carmen-sylva-targoviste-103419",
+          "sourceUrls": [
+            "https://legislatie.just.ro/Public/DetaliiDocument/301308",
+            "https://www.gazetadambovitei.ro/stiri-generale/mai-multe-scoli-din-judet-isi-pierd-personalitatea-juridica-aceasta-nu-are-efecte-asupra-elevilor-si-profesorilor-ci-doar-asupra-functiilor-de-conducere/"
+          ]
+        }
+      ]
+    },
+    "siiirCode": "1561105724",
+    "updatedAt": "2026-12-29",
+    "verifiedFields": [
+      {
+        "checkedAt": "2026-12-29",
+        "field": "denumire",
+        "sourceUrls": [
+          "https://data.gov.ro/dataset/69392a50-5750-4a54-90c1-d461de44da6d/resource/280d52b6-4c5e-489d-9b48-3dd8961f56e0/download/101_claudia.teodorescu_2025-10-08-14_26_03.055.xlsx",
+          "https://www.isj-db.ro/public/public/upload/manager/files/DIVERSE/RETEA_SCOLARA_2025_2026.pdf"
+        ]
+      },
+      {
+        "checkedAt": "2026-12-29",
+        "field": "tip_localitate_judet",
+        "sourceUrls": [
+          "https://data.gov.ro/dataset/69392a50-5750-4a54-90c1-d461de44da6d/resource/280d52b6-4c5e-489d-9b48-3dd8961f56e0/download/101_claudia.teodorescu_2025-10-08-14_26_03.055.xlsx",
+          "https://scoalasmarandagheorghiu.ro/contact/"
+        ]
+      },
+      {
+        "checkedAt": "2026-12-29",
+        "field": "adresa",
+        "sourceUrls": [
+          "https://data.gov.ro/dataset/69392a50-5750-4a54-90c1-d461de44da6d/resource/280d52b6-4c5e-489d-9b48-3dd8961f56e0/download/101_claudia.teodorescu_2025-10-08-14_26_03.055.xlsx",
+          "https://scoalasmarandagheorghiu.ro/contact/"
+        ]
+      },
+      {
+        "checkedAt": "2026-12-29",
+        "field": "telefon_email",
+        "sourceUrls": [
+          "https://www.isj-db.ro/public/public/upload/manager/files/DIVERSE/RETEA_SCOLARA_2025_2026.pdf",
+          "https://scoalasmarandagheorghiu.ro/contact/"
+        ]
+      }
+    ]
+  },
+  "2261106519": {
+    "officialWebsite": {
+      "checkedAt": "2026-12-29",
+      "schoolYear": "2025-2026",
+      "sourceUrls": [
+        "https://colegiulnationaliasi.ro/"
+      ],
+      "value": "https://colegiulnationaliasi.ro"
+    },
+    "siiirCode": "2261106519",
+    "updatedAt": "2026-12-29",
+    "verifiedFields": [
+      {
+        "checkedAt": "2026-12-29",
+        "field": "denumire",
+        "sourceUrls": [
+          "https://data.gov.ro/dataset/69392a50-5750-4a54-90c1-d461de44da6d/resource/280d52b6-4c5e-489d-9b48-3dd8961f56e0/download/101_claudia.teodorescu_2025-10-08-14_26_03.055.xlsx",
+          "https://isjiasi.ro/2025/09/30/reteaua-unitatilor-de-invatamant-pentru-anul-scolar-2025-2026/"
+        ]
+      },
+      {
+        "checkedAt": "2026-12-29",
+        "field": "tip_localitate_judet",
+        "sourceUrls": [
+          "https://data.gov.ro/dataset/69392a50-5750-4a54-90c1-d461de44da6d/resource/280d52b6-4c5e-489d-9b48-3dd8961f56e0/download/101_claudia.teodorescu_2025-10-08-14_26_03.055.xlsx",
+          "https://colegiulnationaliasi.ro/contact/"
+        ]
+      },
+      {
+        "checkedAt": "2026-12-29",
+        "field": "adresa",
+        "sourceUrls": [
+          "https://data.gov.ro/dataset/69392a50-5750-4a54-90c1-d461de44da6d/resource/280d52b6-4c5e-489d-9b48-3dd8961f56e0/download/101_claudia.teodorescu_2025-10-08-14_26_03.055.xlsx",
+          "https://colegiulnationaliasi.ro/contact/"
+        ]
+      }
+    ]
+  },
+  "4061103541": {
+    "officialWebsite": {
+      "checkedAt": "2026-12-29",
+      "schoolYear": "2025-2026",
+      "sourceUrls": [
+        "https://licsfsava.ro/site/wp-content/uploads/2025/10/ROF_CNSS_2025-2026.pdf"
+      ],
+      "value": "https://licsfsava.ro"
+    },
+    "siiirCode": "4061103541",
+    "updatedAt": "2026-12-29",
+    "verifiedFields": [
+      {
+        "checkedAt": "2026-12-29",
+        "field": "denumire",
+        "sourceUrls": [
+          "https://data.gov.ro/dataset/69392a50-5750-4a54-90c1-d461de44da6d/resource/280d52b6-4c5e-489d-9b48-3dd8961f56e0/download/101_claudia.teodorescu_2025-10-08-14_26_03.055.xlsx",
+          "https://licsfsava.ro/site/wp-content/uploads/2025/10/ROF_CNSS_2025-2026.pdf"
+        ]
+      },
+      {
+        "checkedAt": "2026-12-29",
+        "field": "tip_localitate_judet",
+        "sourceUrls": [
+          "https://data.gov.ro/dataset/69392a50-5750-4a54-90c1-d461de44da6d/resource/280d52b6-4c5e-489d-9b48-3dd8961f56e0/download/101_claudia.teodorescu_2025-10-08-14_26_03.055.xlsx",
+          "https://ccd-bucuresti.org/images/PDF/Mentorat/RETEA-SCOLI-APLICATIE-B2025-2026.pdf"
+        ]
+      },
+      {
+        "checkedAt": "2026-12-29",
+        "field": "adresa",
+        "sourceUrls": [
+          "https://licsfsava.ro/site/wp-content/uploads/2025/10/ROF_CNSS_2025-2026.pdf",
+          "https://data.gov.ro/dataset/69392a50-5750-4a54-90c1-d461de44da6d/resource/280d52b6-4c5e-489d-9b48-3dd8961f56e0/download/101_claudia.teodorescu_2025-10-08-14_26_03.055.xlsx"
+        ]
+      },
+      {
+        "checkedAt": "2026-12-29",
+        "field": "telefon_email",
+        "sourceUrls": [
+          "https://licsfsava.ro/site/wp-content/uploads/2025/10/ROF_CNSS_2025-2026.pdf",
+          "https://data.gov.ro/dataset/69392a50-5750-4a54-90c1-d461de44da6d/resource/280d52b6-4c5e-489d-9b48-3dd8961f56e0/download/101_claudia.teodorescu_2025-10-08-14_26_03.055.xlsx"
+        ]
+      }
+    ]
+  }
+}

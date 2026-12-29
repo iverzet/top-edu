@@ -12,6 +12,7 @@ import { getSchoolEnrichment } from "@/lib/school-enrichment";
 import { getAracipStatus } from "@/lib/aracip";
 import { getSchoolInvestments } from "@/lib/school-investments";
 import { getVerifiedSchoolImage } from "@/lib/school-images";
+import { getSchoolExtension } from "@/lib/school-extensions";
 import { profileVariantLabels, profileVariantPresentation, resolveProfileVariant } from "@/lib/profile-variants";
 
 export const dynamicParams = true;
@@ -60,6 +61,7 @@ export default async function SchoolPage({ params }: { params: Promise<{ slug: s
   const quality = aracipStatus ?? enrichment?.quality;
   const schoolInvestments = getSchoolInvestments(school.siiirCode);
   const secondaryContact = school.secondaryContact;
+  const extension = getSchoolExtension(school.siiirCode);
   const secondaryAddressUsed = Boolean(secondaryContact?.address && school.address === secondaryContact.address);
   const secondaryPhoneUsed = Boolean(secondaryContact?.phone && school.phone === secondaryContact.phone);
   const secondaryEmailUsed = Boolean(secondaryContact?.email && school.email === secondaryContact.email);
@@ -187,6 +189,14 @@ export default async function SchoolPage({ params }: { params: Promise<{ slug: s
             </dl>{mapUrl && <a className="map-button" href={mapUrl} target="_blank" rel="noreferrer"><MapPin /> Vezi pe hartă <ExternalLink /></a>}</section>
 
             {history.length > 1 && <section className="facts-card history-card"><h2>Evoluția efectivelor</h2>{history.map((item) => <div className="history-row" key={item.schoolYear}><span>{item.schoolYear}</span><strong>{formatNumber(item.students)} elevi</strong><small>{formatClasses(item.classes)} clase</small></div>)}</section>}
+
+            {extension && <section className="facts-card" id="verificare-structuri"><h2>Verificare și structuri</h2>
+              {extension.officialWebsite && <p>Site oficial verificat la {extension.officialWebsite.checkedAt}: <a href={extension.officialWebsite.value} target="_blank" rel="noreferrer">{extension.officialWebsite.value.replace("https://", "")} <ExternalLink /></a></p>}
+              {extension.relation && <div><p>Unitate cu personalitate juridică (rețeaua școlară {extension.relation.schoolYear}).{extension.relation.structures.length > 0 ? " Structuri arondate:" : ""}</p>{extension.relation.structures.length > 0 && <ul>{extension.relation.structures.map((structure) => <li key={structure.name}>{structure.slug ? <Link href={`/scoli/${structure.slug}`}>{structure.name}</Link> : structure.name}</li>)}</ul>}</div>}
+              {extension.offers && extension.offers.length > 0 && <ul>{extension.offers.map((offer) => <li key={offer.label}>{offer.label} ({offer.schoolYear})</li>)}</ul>}
+              {extension.identityHistory && extension.identityHistory.length > 0 && <ul>{extension.identityHistory.map((event) => <li key={event.description}>{event.schoolYear}: {event.description}</li>)}</ul>}
+              <p><small>Date verificate la {extension.updatedAt} din sursele publice citate în fișă. Câmpurile aflate în conflict între surse nu sunt publicate până la clarificare.</small></p>
+            </section>}
 
             <section className="facts-card source-card" id="surse"><h2>Surse și verificare</h2><p>Fiecare indicator păstrează legătura spre setul public din care provine. Datele județene sunt marcate separat.</p>
               <a href={SCHOOL_NETWORK_SOURCE} target="_blank" rel="noreferrer">Rețeaua școlară <ArrowUpRight /></a>{enrollment && <a href={enrollment.source} target="_blank" rel="noreferrer">Elevi și clase <ArrowUpRight /></a>}{quality && <a href={quality.source} target="_blank" rel="noreferrer">Registrul ARACIP <ArrowUpRight /></a>}{coordinates && <a href={coordinates.source} target="_blank" rel="noreferrer">Coordonate școli <ArrowUpRight /></a>}
