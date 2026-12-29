@@ -16,6 +16,8 @@ import { getSchoolExtension } from "@/lib/school-extensions";
 import { profileVariantLabels, profileVariantPresentation, resolveProfileVariant } from "@/lib/profile-variants";
 
 export const dynamicParams = true;
+// Profiles are static JSON data: cache each rendered page for a day (ISR).
+export const revalidate = 86400;
 const numberFormatter = new Intl.NumberFormat("ro-RO");
 const SCHOOL_NETWORK_SOURCE = "https://data.gov.ro/dataset/retea-scolara-2025-2026";
 const AFIR_BENEFICIARIES_SOURCE = "https://www.afir.ro/rapoarte/beneficiari-de-fonduri-europene/date-deschise/";
