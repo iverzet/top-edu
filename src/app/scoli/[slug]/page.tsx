@@ -7,6 +7,7 @@ import {
   MapPin, School, ShieldCheck, Sparkles, TrendingUp, Users,
 } from "lucide-react";
 import { getSchool } from "@/lib/schools";
+import { getVerifiedDriveUpdates } from "@/lib/drive-verified";
 import { getExamResults } from "@/lib/exam-results";
 import { getSchoolEnrichment } from "@/lib/school-enrichment";
 import { getAracipStatus } from "@/lib/aracip";
@@ -47,6 +48,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function SchoolPage({ params }: { params: Promise<{ slug: string }> }) {
   const school = getSchool((await params).slug);
   if (!school) notFound();
+  const verifiedUpdates = getVerifiedDriveUpdates(school.siiirCode);
 
   const examResults = getExamResults(school.siiirCode);
   const enrichment = getSchoolEnrichment(school.siiirCode);
@@ -137,6 +139,17 @@ export default async function SchoolPage({ params }: { params: Promise<{ slug: s
               <p className="kicker">Profil {categoryLabel.toLowerCase()}</p><h2>{category.focusTitle}</h2>
               <div className="category-focus-grid">{category.focusItems.map((item, index) => <div key={item}><span>{String(index + 1).padStart(2, "0")}</span><strong>{item}</strong></div>)}</div>
             </section>
+
+            {verifiedUpdates.length > 0 && <section className="content-card" id="actualizari-verificate">
+              <p className="kicker">Informații verificate</p>
+              <h2>Documente și noutăți despre instituție</h2>
+              <p className="card-intro">Datele istorice descriu perioada indicată în document. Data consultării arată când a fost verificată sursa.</p>
+              {verifiedUpdates.map(item => <div className="tag-group" key={`${item.field}-${item.sourceUrl}`}>
+                <h3>{item.label}</h3>
+                <p>{item.value}</p>
+                <small>Verificat · <a href={item.sourceUrl} target="_blank" rel="noreferrer">Sursa</a> · Consultat la {formatCandidateDate(item.consultedAt)}{item.eventDate && <> · Data evenimentului: {formatCandidateDate(item.eventDate)}</>}</small>
+              </div>)}
+            </section>}
 
             {enrollment && <section className="content-card" id="elevi">
               <p className="kicker">Anul școlar {enrollment.schoolYear}</p><h2>Elevi și ofertă educațională</h2>
